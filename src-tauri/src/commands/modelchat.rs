@@ -791,8 +791,8 @@ mod tests {
             models,
             vec![
                 "deepseek/deepseek-v4-flash",
-                "anthropic/claude-sonnet-4.6",
-                "openai/gpt-5.5",
+                "deepseek/deepseek-v4-pro",
+                "google/gemini-3.7-flash",
             ]
         );
     }
