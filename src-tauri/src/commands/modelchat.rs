@@ -454,8 +454,8 @@ fn fallback_models(provider: &str) -> Vec<&'static str> {
         ],
         "uberllm" => vec![
             "deepseek/deepseek-v4-flash",
-            "anthropic/claude-sonnet-4.6",
-            "openai/gpt-5.5",
+            "deepseek/deepseek-v4-pro",
+            "google/gemini-3.7-flash",
         ],
         "trustedrouter" => vec![
             "deepseek/deepseek-v4-flash",
